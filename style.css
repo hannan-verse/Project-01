@@ -1,0 +1,444 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+/* ================
+     menubar start
+=================== */
+/* basic css begin */
+
+.zone{
+    width: 1290px;
+    margin: 0 auto;
+    
+   
+}
+.toto{
+   display: flex;
+   
+}
+nav .toto{
+    align-items: center;  
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+
+}
+nav{
+    background: #FAE3B6;
+    padding: 47px 60px;
+}
+
+
+/* basic css finished */
+
+
+
+.logo{
+width: 22%;
+}
+.menu{
+width: 50%;
+font-family: "Poppins", sans-serif;
+font-size: 24px;
+ font-weight:600;
+
+}
+.menu ul{
+    display: flex;
+    column-gap: 59px;
+    cursor: pointer;    
+}
+.menu ul li{
+     position: relative;
+}
+ li::after{
+ position: absolute;
+ background: #FDBB57;
+ left: 0px;
+ bottom: -4px;
+ height: 2px;
+ width: 0px;
+ content: "";
+ transition: .4s;
+}
+li:hover::after{
+    width: 100%;
+}
+
+.button{
+width: 28%;
+text-align: right;
+}
+.button a{
+    display: inline-block;
+    background: #FDBB57;
+    border-radius: 10px;
+    font-family:"Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border: 1px solid transparent;
+    transition: .4s;
+}
+.button a:first-child{
+    margin-right: 5px;
+}
+.button a:hover{
+    background: #FAE3B6;                                                
+    border-color: rgba(0,0,0,0.10);
+box-shadow: -3px 12px 23px -10px rgba(0,0,0,0.75);
+-webkit-box-shadow: -3px 12px 23px -10px rgba(0,0,0,0.75);
+-moz-box-shadow: -3px 12px 23px -10px rgba(0,0,0,0.75);
+} 
+
+
+/* ================
+     menubar end
+=================== */
+/* ================
+    banner start
+=================== */
+.text{
+    width: 50%;
+  
+}
+.pic{
+    width: 50%;
+    
+}
+.mehu{
+    background: #FAE3B6;
+    padding-top: 117px;
+    padding-bottom: 102px;
+}
+.mehu .toto{
+    display: flex;
+    
+}
+.mehu h1{
+    font-size: 64px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    width: 530px;
+}
+.mehu p{
+     font-size: 22px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    width: 530px;
+    padding-top: 38px;
+    padding-bottom: 80px;
+}
+.mehu a{
+    background: black;
+    color: white;
+    padding: 25px 91px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    border: 1px solid transparent; 
+    transition: .4s; 
+}
+.mehu a:hover{
+    background: #FAE3B6;
+    border-color: rgba(0,0,0,0.10);
+    color: black;
+    box-shadow: -3px 12px 8px -3px rgba(0,0,0,0.75);
+-webkit-box-shadow: -3px 12px 8px -3px rgba(0,0,0,0.75);
+-moz-box-shadow: -3px 12px 8px -3px rgba(0,0,0,0.75);;
+}
+
+/* ================
+    banner end
+=================== */
+/* ================
+    collection start
+=================== */
+.collection h2{
+    text-align: center;
+    font-family: "Frank Ruhl Libre", serif;
+    font-size:64px;
+    font-weight: 700px;
+    color: black;
+    margin-top:217px;
+    margin-bottom:108px;
+}
+.collection .pro{
+    width: 349px;
+    height: 402px;
+    background: gray;
+    border-radius: 20px;
+    position: relative;
+    
+
+}
+.pro img{
+    width: 100%;
+    height: 100%;
+    
+}
+.collection .toto{
+    justify-content: space-between;
+}
+.collection .overpage{
+    background: rgba(0,0,0,0);
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    position: absolute;
+    top: -192px;
+    left: 0;
+    visibility:hidden;
+    transition: .4s;
+    
+}
+.collection .pro:hover .overpage{
+    top: 0px;
+    visibility:visible; 
+} 
+.overpage a {
+    position: absolute;
+    top: 305px;
+    left: 20px;
+    padding-top: 9px;
+    padding-left: 108px;
+    padding-right: 108px;
+    padding-bottom: 6px;
+    background: white;
+    color: black;
+    border-radius: 20px;
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 400px;
+}
+/* ================
+    collection end
+=================== */
+/* ================
+    highlight
+=================== */
+.highlight{
+    margin: 188px 0px;
+    position: relative;
+}
+.highlight .img{
+   position: absolute;
+   top: 100px;
+   left: 34px;
+   z-index: -2;
+}
+.highlight .feat {
+    position: absolute;
+    right: -453px;
+    top: 155px;
+}
+.highlight .feat h2{
+    font-family: "Frank Ruhl Libre", serif;
+    font-size: 64px;
+    font-weight: 700px;
+    width: 437px;
+    color: black;
+    
+}
+.highlight .feat p{
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 600px;
+    width: 443px;
+    color: black; 
+    padding-top: 63px;
+
+}
+.highlight .toto{
+    align-items: center;
+    position: absolute;
+    z-index: 10;
+}
+
+
+.highlight .bar {
+    position: absolute;
+    top: 667px;
+    right: 251px;
+}
+.highlight .marks{
+    width: 793px;
+    height: 280px;
+    background: #FEECC8;
+    border-radius: 20px;
+    z-index: 1;   
+    position: relative;  
+}
+.highlight .marks .x1{
+    position: absolute;
+    top: 77px;
+    left: 72px;
+    text-align: center;
+}
+.highlight .marks .x2{
+    position: absolute;
+    top: 77px;
+    left: 306px;
+    text-align: center;
+}
+.highlight .marks .x3{
+    position: absolute;
+    top: 77px;
+    left: 563px;
+    text-align: center;
+}
+.highlight .marks h2{
+  font-family: "Podkova", serif;
+  font-size: 64px;
+  font-weight: 700px;
+  padding-bottom: 28px;
+}
+.highlight .marks p{
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  font-weight: 500px; 
+}
+.highlight .marks .line{
+    width: 1px;
+    height: 143px;
+    background: black;
+    position: absolute;
+    top: 0px;
+    right: -37px;
+}
+/* ================
+     highlight
+=================== */
+/* ================
+     BEST
+=================== */
+
+.best {
+    position: absolute;
+    bottom: -3000px;
+    width: 100%;
+    height: 828px;
+    background: #CFA485;
+}
+.posi{
+    display: flex;
+}
+.best .left{
+     width: 40%;     
+}
+.left h2{
+    font-family: "Frank Ruhl Libre", serif;
+    font-size: 64px;
+    font-weight: 700px;
+    padding-top: 36px;
+    color: white;
+}
+.left p{
+    font-family: "Frank Ruhl Libre", serif;
+    font-size: 24px;
+    font-weight: 700px;
+    width: 392px;
+    color: white;
+    padding-top: 43px;
+    padding-bottom: 85px;
+}
+.left a{
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 600px;
+   background: black;
+   color: white;
+   border-radius: 10px;
+   padding: 25px 86px;
+   border: 1px solid transparent;
+   transition: .4s;
+}
+.left a:hover{
+    background: #CFA485;
+    border: 1px solid rgba(0,0,0,0.10);
+    color: black;
+    box-shadow: -1px 13px 17px -4px rgba(0,0,0,0.51);
+    -webkit-box-shadow: -1px 13px 17px -4px rgba(0,0,0,0.51);
+    -moz-box-shadow: -1px 13px 17px -4px rgba(0,0,0,0.51);
+}
+.best .right{
+    width: 60%;
+    display: flex;
+    column-gap: 31px;
+    padding-top: 56px;
+
+}
+.right .img1{
+    width: 366px;
+    height: 551px;
+    background: white;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+}
+.right .img1 .v1{
+    width: 366px;
+    height: 424px;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    background: white;
+}
+.right .img1 .v2{
+    width: 366px;
+    height: 424px;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    background: white;
+}
+.img1 h3{
+    font-size: 22px;
+    font-weight: 600px;
+    font-family: "Poppins", sans-serif;
+}
+.img1 p{
+    font-size: 24px;
+    font-weight: 400px;
+    font-family: "Poppins", sans-serif;  
+}
+.img1 .opa{
+    color: #C4C4C4;    
+}
+.img1 .leo{
+   padding: 23px 182px 45px 22px;    
+}
+.para{
+  display: flex;
+  column-gap: 38px;
+}
+.leo .pera{
+    padding-top: 102px;
+    opacity: 0;
+    transition: .3s;
+}
+.leo .gera{
+    padding-top: 102px;
+    opacity: 0;
+    transition: .3s;
+}
+.leo:hover .pera{
+    opacity: 1;
+    padding-top: 0px;
+    
+} 
+.leo:hover .gera{
+    opacity: 1;
+    padding-top: 0px;
+    
+} 
+
+/* ================
+ BEST
+=================== */
+
+
+
+
